@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+*.pkl
+*.h5
+*.tflite
+
+# Node / OS
+node_modules/
+.DS_Store
+
+# Secrets
+.env
